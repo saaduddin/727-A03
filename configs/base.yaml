@@ -1,0 +1,11 @@
+# Base configuration shared across all runs
+model: resnet18
+dataset: cifar10
+epochs: 5
+batch_size: 128
+lr: 0.01
+momentum: 0.9
+weight_decay: 0.0005
+num_workers: 2
+seed: 42
+warmup_epochs: 1

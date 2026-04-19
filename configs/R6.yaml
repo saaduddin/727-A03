@@ -1,0 +1,6 @@
+# R6: DDP + AMP
+# Overrides base.yaml — see README.md for usage
+
+strategy: ddp
+amp: true
+grad_accum_steps: 1

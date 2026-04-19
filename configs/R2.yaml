@@ -1,0 +1,6 @@
+# R2: DataParallel wrapper on single GPU
+# Overrides base.yaml — see README.md for usage
+
+strategy: dataparallel
+amp: false
+grad_accum_steps: 1

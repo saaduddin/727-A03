@@ -1,0 +1,6 @@
+# R7: DDP + gradient accumulation
+# Overrides base.yaml — see README.md for usage
+
+strategy: ddp
+amp: false
+grad_accum_steps: 4

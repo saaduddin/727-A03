@@ -1,0 +1,6 @@
+# R1: Single GPU baseline — no optimizations
+# Overrides base.yaml — see README.md for usage
+
+strategy: single
+amp: false
+grad_accum_steps: 1

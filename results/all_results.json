@@ -1,0 +1,210 @@
+{
+  "R1": [
+    {
+      "run_id": "R1",
+      "repeat": 1,
+      "epoch_time": 10.274375557899475,
+      "throughput": 4866.475798770797,
+      "test_acc": 76.43,
+      "peak_mem": 779.221504
+    },
+    {
+      "run_id": "R1",
+      "repeat": 2,
+      "epoch_time": 9.944902777671814,
+      "throughput": 5027.70123728705,
+      "test_acc": 78.29,
+      "peak_mem": 779.221504
+    },
+    {
+      "run_id": "R1",
+      "repeat": 3,
+      "epoch_time": 9.910499691963196,
+      "throughput": 5045.15428627145,
+      "test_acc": 77.54,
+      "peak_mem": 779.221504
+    }
+  ],
+  "R2": [
+    {
+      "run_id": "R2",
+      "repeat": 1,
+      "epoch_time": 10.02773118019104,
+      "throughput": 4986.172754488163,
+      "test_acc": 76.77,
+      "peak_mem": 779.221504
+    },
+    {
+      "run_id": "R2",
+      "repeat": 2,
+      "epoch_time": 10.057900428771973,
+      "throughput": 4971.2164436395,
+      "test_acc": 78.37,
+      "peak_mem": 779.221504
+    },
+    {
+      "run_id": "R2",
+      "repeat": 3,
+      "epoch_time": 9.96196711063385,
+      "throughput": 5019.089045839928,
+      "test_acc": 75.7,
+      "peak_mem": 779.221504
+    }
+  ],
+  "R3": [
+    {
+      "run_id": "R3",
+      "repeat": 1,
+      "epoch_time": 10.026921510696411,
+      "throughput": 4986.57538574143,
+      "test_acc": 77.26,
+      "peak_mem": 824.33536
+    },
+    {
+      "run_id": "R3",
+      "repeat": 2,
+      "epoch_time": 10.288666844367981,
+      "throughput": 4859.71610863948,
+      "test_acc": 76.98,
+      "peak_mem": 824.048128
+    },
+    {
+      "run_id": "R3",
+      "repeat": 3,
+      "epoch_time": 10.195583462715149,
+      "throughput": 4904.084222629146,
+      "test_acc": 76.31,
+      "peak_mem": 824.048128
+    }
+  ],
+  "R4": [
+    {
+      "run_id": "R4",
+      "repeat": 1,
+      "epoch_time": 10.143005847930908,
+      "throughput": 4929.505192999529,
+      "test_acc": 78.05,
+      "peak_mem": 459.834368
+    },
+    {
+      "run_id": "R4",
+      "repeat": 2,
+      "epoch_time": 9.994746327400208,
+      "throughput": 5002.628217079102,
+      "test_acc": 77.64,
+      "peak_mem": 460.6208
+    },
+    {
+      "run_id": "R4",
+      "repeat": 3,
+      "epoch_time": 10.241997122764587,
+      "throughput": 4881.860383349109,
+      "test_acc": 78.12,
+      "peak_mem": 460.6208
+    }
+  ],
+  "R5": [
+    {
+      "run_id": "R5",
+      "repeat": 1,
+      "epoch_time": 9.961391687393188,
+      "throughput": 5019.378975256877,
+      "test_acc": 67.86,
+      "peak_mem": 792.026624
+    },
+    {
+      "run_id": "R5",
+      "repeat": 2,
+      "epoch_time": 10.004246592521667,
+      "throughput": 4997.877605033826,
+      "test_acc": 64.81,
+      "peak_mem": 792.026624
+    },
+    {
+      "run_id": "R5",
+      "repeat": 3,
+      "epoch_time": 10.127728581428528,
+      "throughput": 4936.941151018429,
+      "test_acc": 66.86,
+      "peak_mem": 792.026624
+    }
+  ],
+  "R6": [
+    {
+      "run_id": "R6",
+      "repeat": 1,
+      "epoch_time": 10.068226933479309,
+      "throughput": 4966.117701790949,
+      "test_acc": 78.05,
+      "peak_mem": 504.136704
+    },
+    {
+      "run_id": "R6",
+      "repeat": 2,
+      "epoch_time": 10.110663771629333,
+      "throughput": 4945.273735667159,
+      "test_acc": 77.64,
+      "peak_mem": 504.136704
+    },
+    {
+      "run_id": "R6",
+      "repeat": 3,
+      "epoch_time": 10.284905314445496,
+      "throughput": 4861.49346749681,
+      "test_acc": 78.12,
+      "peak_mem": 504.136704
+    }
+  ],
+  "R7": [
+    {
+      "run_id": "R7",
+      "repeat": 1,
+      "epoch_time": 10.227263808250427,
+      "throughput": 4888.893152405489,
+      "test_acc": 67.33,
+      "peak_mem": 837.920256
+    },
+    {
+      "run_id": "R7",
+      "repeat": 2,
+      "epoch_time": 10.368301272392273,
+      "throughput": 4822.390735610205,
+      "test_acc": 66.17,
+      "peak_mem": 837.920256
+    },
+    {
+      "run_id": "R7",
+      "repeat": 3,
+      "epoch_time": 10.312536120414734,
+      "throughput": 4848.4678663107725,
+      "test_acc": 67.25,
+      "peak_mem": 837.920256
+    }
+  ],
+  "R8": [
+    {
+      "run_id": "R8",
+      "repeat": 1,
+      "epoch_time": 10.062655806541443,
+      "throughput": 4968.867162036531,
+      "test_acc": 67.37,
+      "peak_mem": 546.05824
+    },
+    {
+      "run_id": "R8",
+      "repeat": 2,
+      "epoch_time": 10.258405447006226,
+      "throughput": 4874.051845415392,
+      "test_acc": 66.88,
+      "peak_mem": 546.05824
+    },
+    {
+      "run_id": "R8",
+      "repeat": 3,
+      "epoch_time": 10.15237283706665,
+      "throughput": 4924.957032453372,
+      "test_acc": 66.57,
+      "peak_mem": 546.05824
+    }
+  ]
+}

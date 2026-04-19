@@ -1,0 +1,6 @@
+# R4: Single GPU + AMP (mixed precision)
+# Overrides base.yaml — see README.md for usage
+
+strategy: single
+amp: true
+grad_accum_steps: 1
